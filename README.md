@@ -1,4 +1,4 @@
- <p align="center">
+<p align="center">
   <a href="https://github.com/8ug8ird/ByeBlocked">
     <img src="assets/0.png" alt="ByeBlocked" width="800">
   </a>
@@ -13,7 +13,7 @@
 
 A BetterDiscord plugin that extends Discord's blocking behavior to hide and silence blocked users.
 
-[Download](https://github.com/8ug8ird/ByeBlocked/releases/latest) · [Report an issue](https://github.com/8ug8ird/ByeBlocked/issues) · [Contribute](https://github.com/8ug8ird/ByeBlocked/pulls) · [Discussions](https://github.com/8ug8ird/ByeBlocked/discussions) 
+[Download](https://github.com/8ug8ird/ByeBlocked/releases/latest) · [Report an issue](https://github.com/8ug8ird/ByeBlocked/issues) · [Contribute](https://github.com/8ug8ird/ByeBlocked/pulls) · [Discussions](https://github.com/8ug8ird/ByeBlocked/discussions)
 
 </div>
 
@@ -25,6 +25,8 @@ A BetterDiscord plugin that extends Discord's blocking behavior to hide and sile
 > Discord has announced plans to replace its Electron desktop client with a native Rust client. ByeBlocked depends on BetterDiscord and the current client’s internals, so it will not automatically be compatible with the replacement.
 >
 > Future support will depend on whether BetterDiscord or another suitable integration becomes available. A rewrite of ByeBlocked alone would not resolve this dependency.
+>
+> [Discold Desktop](https://github.com/8ug8ird/Discold-Desktop) is a companion Windows project that preserves Discord’s Electron client with BetterDiscord support, so you can keep using ByeBlocked there. Its continued compatibility depends on Discord’s servers continuing to accept the preserved client.
 >
 > ByeBlocked has not been discontinued. Development continues for the current client, and this notice does not indicate a current compatibility issue.
 
