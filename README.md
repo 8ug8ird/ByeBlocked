@@ -13,7 +13,7 @@
 
 A BetterDiscord plugin that extends Discord's blocking behavior to hide and silence blocked users.
 
-[Download](https://github.com/8ug8ird/ByeBlocked/releases/latest) · [Report an issue](https://github.com/8ug8ird/ByeBlocked/issues) · [Discord](https://discord.gg/ND2sCRFB72) · [Contribute](https://github.com/8ug8ird/ByeBlocked/pulls) · [Discussions](https://github.com/8ug8ird/ByeBlocked/discussions)
+[Download](https://github.com/8ug8ird/ByeBlocked/releases/latest) · [Report an issue](https://github.com/8ug8ird/ByeBlocked/issues) · [Contribute](https://github.com/8ug8ird/ByeBlocked/pulls) · [Discord](https://discord.gg/ND2sCRFB72) · [Discussions](https://github.com/8ug8ird/ByeBlocked/discussions)
 
 </div>
 
